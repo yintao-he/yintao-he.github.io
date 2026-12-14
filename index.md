@@ -51,9 +51,7 @@ Mengdi Wang, Yinhe Han, Ying Wang, "CIMAS: Towards Automatic CIM-based ASIP Gene
 
 ## Honors and Awards
 
-* 2024 Special Prize of President Scholarship of the Chinese Academy of Sciences (中科院院长特别奖)
-* 2022 National Scholarship
-* 2022 Director's Special Scholarship in the Institute of Computing Technology, Chinese Academy of Sciences
+* 2024 Special Prize of President Scholarship of the Chinese Academy of Sciences
 * 2020 DAC Young Fellows Poster Presentation Award
 * 2020 DAC Young Fellowship
 * 2019 Outstanding Graduation Thesis (Top 5 in the department)
